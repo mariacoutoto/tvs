@@ -1,0 +1,72 @@
+
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="That's 70s Ao Vivo
+https://lightning-now70s-samsungnz.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-id=""That's 80s Ao Vivo
+#EXTINF:-1 tvg-id=""Top Tv Ao Vivo
+https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id=""Retro Plus TV Ao Vivo
+https://scl.edge.grupoz.cl/retroplustvuno/live/chunklist_w165173139.m3u8
+#EXTINF:-1 tvg-id=""Web Tv Clássicos do Cinema Ao Vivo
+https://live20.bozztv.com/giatvplayout7/giatv-208272/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id=""Filmes Online Ao Vivo
+https://stream.ads.ottera.tv/cl/260501d7qclk9uf481ralc32eg/1920x1080_6046040_3_f.m3u8?i=728_6178
+#EXTINF:-1 tvg-id=""Web Tv Cine Ao Vivo
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+#EXTINF:-1 tvg-id=""Sony One Cinema Ao Vivo
+https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-id=""GLN TV Ao Vivo
+https://stmv8.samcast.com.br/glnfilmes/glnfilmes/playlist.m3u8?hls_ctx=257368e6
+#EXTINF:-1 tvg-id=""Runtime Ação Ao Vivo
+https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#EXTINF:-1 tvg-id=""Classique TV Ao Vivo
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:-1 tvg-id=""Tv Carioca Internacional Ao Vivo
+https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/chunklist_w1805207342.m3u8
+#EXTINF:-1 tvg-id=""Sony One Emoções Ao Vivo
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-id=""Canal 2 - Tv Nova Juarez Ao Vivo
+https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/chunklist_w1869651705.m3u8
+#EXTINF:-1 tvg-id="CHANNEL 1 Ao Vivo
+https://stmv2.painelvideocast.com.br/movies1/movies1/chunklist_w280488075.m3u8
+#EXTINF:-1 tvg-id="Rakuten TV Português Ao Vivo
+https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6741/0e706a72-0286-47cd-8da2-2e60d02f1e16/4.m3u8
+#EXTINF:-1 tvg-id="MyTime Movie Network - Brasil Ao Vivo
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist720p.m3u8
+#EXTINF:-1 tvg-id="Rakuten tv Sci-fi Ao Vivo
+https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6740/03eb4f87-9e93-4932-a28f-b737ae19cc0e/4.m3u8
+#EXTINF:-1 tvg-id="Soul tv
+https://cdn-tiva-video04-logicahost-com-br.smartbit.co/isonata/isonata/chunklist_w671284461.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
